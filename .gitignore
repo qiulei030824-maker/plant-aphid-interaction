@@ -1,0 +1,46 @@
+# 数据文件
+data/raw/
+data/processed/
+data/external/
+*.h5ad
+*.fasta
+*.fastq
+*.bam
+*.vcf
+
+# 环境相关
+envs/
+.conda/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 结果文件
+results/**/*.pdf
+results/**/*.png
+results/**/*.jpg
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 大型文件
+*.zip
+*.tar.gz
+*.7z
+
+# 配置文件（可能包含敏感信息）
+config/private*
+secrets.yaml
+*.key
+*.pem
